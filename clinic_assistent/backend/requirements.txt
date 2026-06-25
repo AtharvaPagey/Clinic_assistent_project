@@ -1,0 +1,10 @@
+fastapi[all]
+uvicorn
+pydantic
+motor
+python-dotenv
+passlib[bcrypt]
+pyjwt
+python-jose
+bcrypt==4.0.1
+pymongo[srv]

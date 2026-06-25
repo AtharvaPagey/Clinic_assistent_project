@@ -1,0 +1,211 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f8fc;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+}
+
+.login {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 8px 15px;
+  margin-right: 10px;
+  border-radius: 6px;
+}
+
+.signup {
+  background: #0a58ca;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+/* Title */
+.title {
+  margin: 30px 0;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  width: 400px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Tags */
+.tags {
+  margin-top: 10px;
+}
+
+.tags span {
+  display: inline-block;
+  background: #e0e0e0;
+  padding: 6px 12px;
+  border-radius: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+/* Selected */
+.selected {
+  margin-top: 30px;
+}
+
+/* Button */
+.predict {
+  margin-top: 30px;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #007bff, #0056d2);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.predictions-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 1.5rem 0;
+}
+
+.accordion-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+  background: #fff;
+}
+
+.accordion-card:hover {
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.accordion-card.top-match {
+  border-color: #4f8ef7;
+  border-width: 2px;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+}
+
+.accordion-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.accordion-disease-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.badge-top {
+  background: #eef3ff;
+  color: #3a6be8;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.accordion-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.accordion-score {
+  font-size: 15px;
+  font-weight: 700;
+  color: #4f8ef7;
+}
+
+.accordion-chevron {
+  font-size: 18px;
+  color: #999;
+  transition: transform 0.2s;
+  line-height: 1;
+}
+
+.accordion-chevron.rotated {
+  transform: rotate(-180deg);
+}
+
+.accordion-body {
+  border-top: 1px solid #f0f0f0;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.acc-item strong {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.acc-item p, .acc-item ul {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.acc-item ul {
+  padding-left: 18px;
+}
+
+.acc-item.warning {
+  background: #fff8f0;
+  border-left: 3px solid #f59e0b;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.acc-item.muted p, .acc-item.muted strong {
+  color: #aaa;
+  font-size: 12px;
+}

@@ -1,0 +1,42 @@
+# ── Core Numeric / Data ──────────────────────────────────────────────────────
+numpy
+pandas
+
+# ── Databases & Utilities ────────────────────────────────────────────────────
+mysql-connector-python
+neo4j
+python-dotenv
+pymongo[srv]
+
+# ── PDF, Document & Image Processing ─────────────────────────────────────────
+opencv-python
+pymupdf
+pymupdf4llm
+pytesseract
+
+# ── Machine Learning & NLP ───────────────────────────────────────────────────
+medspacy
+scispacy
+sentence-transformers
+spacy
+transformers
+
+# scispacy models (Direct URLs are required for these specific models)
+# Note: Install these with `pip install --no-deps <url>` if you want to strictly avoid re-resolving spacy.
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_sm-0.5.4.tar.gz
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_ner_bc5cdr_md-0.5.4.tar.gz
+
+# ── Vector Search & Storage ──────────────────────────────────────────────────
+chromadb
+faiss-cpu
+motor
+
+# ── GenAI & LangChain Ecosystem ──────────────────────────────────────────────
+google-genai
+langchain
+langchain-chroma
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-ollama
+langchain-text-splitters

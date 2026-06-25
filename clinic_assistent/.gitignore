@@ -1,0 +1,13 @@
+data
+.vscode
+venv
+.env
+.venv
+__pycache__
+data_transform_pipeline/transform/
+intake_pipeline/intakeenv/
+/backend/backendenv
+/trial_data/
+REP/repenv
+ranking_engine/rankenv
+node_modules
